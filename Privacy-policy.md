@@ -1,0 +1,1 @@
+This extension does not collect any of your private information, but it still needs permission to manually block Facebook's `seen` and `typing` indicators. My extension is absolutely open source. You can build it from here and check the built source code that is installed in your browser.
