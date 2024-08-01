@@ -1,7 +1,7 @@
 # Tame Usage Guide
 
 ## Description
-Tame is a Chrome extension designed to block `seen`, `typing`, and `seen stories` indicators on Facebook. You can configure it to block specific conversations.
+Tame is a extension designed to block `seen`, `typing`, and `seen stories` indicators on Facebook. You can configure it to block specific conversations.
 
 ## Usage
 Tame operates in two blocking modes: `blacklist` and `whitelist`. By default, it is set to `blacklist` mode.
